@@ -1,0 +1,117 @@
+{
+  "slug": "groyp",
+  "name": "Groyper",
+  "symbol": "GROYP",
+  "master": "EQAtwo6qMNwtr0iTA9eKVZ32cuACFJ0VKd78GrBWOe83-X1P",
+  "decimals": 9,
+  "github": {
+    "owner": "Freebielife",
+    "repo": "GROYP"
+  },
+  "pools": [
+    {
+      "address": "EQDPtuvcV-lq_i3aYT9ZCEOKIj4EwcrnsBJjMJmQpehBeSPD",
+      "dex": "stonfi",
+      "quote": "TON",
+      "evidence": "https://tonapi.io/v2/accounts/EQDPtuvcV-lq_i3aYT9ZCEOKIj4EwcrnsBJjMJmQpehBeSPD/events?limit=100"
+    },
+    {
+      "address": "EQBGWoNh9FYCgXqnmvi1x5-FO5LtkBPAlW3n_Tbane3BZYSw",
+      "dex": "dedust",
+      "quote": "TON",
+      "evidence": "https://tonapi.io/v2/accounts/EQBGWoNh9FYCgXqnmvi1x5-FO5LtkBPAlW3n_Tbane3BZYSw/events?limit=100"
+    },
+    {
+      "address": "EQBIMZNnxSJ0V_v5uFkFxGaBDQc_1SCkQfakFABVWsnCa45e",
+      "dex": "stonfi",
+      "quote": "TON",
+      "evidence": "https://tonapi.io/v2/accounts/EQBIMZNnxSJ0V_v5uFkFxGaBDQc_1SCkQfakFABVWsnCa45e/events?limit=100"
+    }
+  ],
+  "primary_pool": "EQDPtuvcV-lq_i3aYT9ZCEOKIj4EwcrnsBJjMJmQpehBeSPD",
+  "links": {
+    "website": "https://groyponton.xyz",
+    "telegram": "https://t.me/GroyperonTon",
+    "x": "https://x.com/groyp_on_ton"
+  },
+  "services": {
+    "UQD4uGNdB4a3f52mYOZf0x1nCmdd1DAvrLppL0a1cetTYCQx": "Binance",
+    "EQDPfqI17W9lF-3OmAJu92GOn22BoTMdTmW6cY4s0V-ArRRY": "Bybit"
+  },
+  "engine_version": "1.3.0",
+  "discovery": {
+    "checkedAt": 1795630320,
+    "sources": [
+      "https://tonapi.io/v2/jettons/EQAtwo6qMNwtr0iTA9eKVZ32cuACFJ0VKd78GrBWOe83-X1P",
+      "https://api.geckoterminal.com/api/v2/networks/ton/tokens/EQAtwo6qMNwtr0iTA9eKVZ32cuACFJ0VKd78GrBWOe83-X1P/pools?page=1",
+      "https://api.geckoterminal.com/api/v2/networks/ton/tokens/EQAtwo6qMNwtr0iTA9eKVZ32cuACFJ0VKd78GrBWOe83-X1P/pools?page=2",
+      "https://api.geckoterminal.com/api/v2/networks/ton/tokens/EQAtwo6qMNwtr0iTA9eKVZ32cuACFJ0VKd78GrBWOe83-X1P/pools?page=3"
+    ],
+    "primaryPoolPolicy": "largest indexed USD liquidity among swap-verified supported TON pools"
+  },
+  "project_description": {
+    "text": "Oldest living memecoin on Ton 💎 The very first Groyper in crypto 🐸 Saving the world from the cult ✊",
+    "origin": "token_metadata",
+    "sources": [
+      "https://tonapi.io/v2/jettons/EQAtwo6qMNwtr0iTA9eKVZ32cuACFJ0VKd78GrBWOe83-X1P"
+    ],
+    "checked_at": "2026-11-25"
+  },
+  "logo_file": "web/project-logo.webp",
+  "logo_origin": "user_supplied",
+  "logo_source": "image(20261125-180730).png; Library libfile_79f3bdcb202c81918fb1025b9b7e5b49",
+  "flag_file": "web/project-flag.webp",
+  "flag_source": "TONecoFlags-catalog-standalone.html #193, explicitly selected by user",
+  "additional_project_links": [
+    {
+      "url": "https://t.me/groyp",
+      "label_ru": "Telegram · groyp",
+      "label_en": "Telegram · groyp"
+    },
+    {
+      "url": "https://t.me/anygroyp",
+      "label_ru": "Telegram · anygroyp",
+      "label_en": "Telegram · anygroyp"
+    }
+  ],
+  "service_provenance": {
+    "0:f8b8635d0786b77f9da660e65fd31d670a675dd4302facba692f46b571eb5360": {
+      "category": "custody",
+      "source": "User-provided attribution, 2026-11-22; ownership not independently verified"
+    },
+    "0:cf7ea235ed6f6517edce98026ef7618e9f6d81a1331d4e65ba718e2cd15f80ad": {
+      "category": "custody",
+      "source": "User-provided attribution, 2026-11-22; ownership not independently verified"
+    }
+  },
+  "template_repository": "Freebielife/TON-Observatory-Template",
+  "max_html_bytes": 2500000,
+  "ui": {
+    "holders_initial": 10,
+    "holders_expanded": 20
+  },
+  "methodology": {
+    "valuation": "last observed swap in primary_pool times CURRENT total supply; not circulating market cap",
+    "primary_pool": "EQDPtuvcV-lq_i3aYT9ZCEOKIj4EwcrnsBJjMJmQpehBeSPD",
+    "sellers": "sum of successful supported native TON swap sales; service roles excluded",
+    "holders": "balances excluding known services and identified contracts; unclassified accounts may remain until verified",
+    "burns": "accepted burn notifications and zero-address transfers shown as distinct evidence",
+    "usd": "historical TON/USD rate from CoinGecko",
+    "history": "incremental confirmed swaps; missing intervals remain partial"
+  },
+  "branding": {
+    "hero": {
+      "origin": "user_supplied",
+      "source": "image(20261125-180730).png; Library libfile_79f3bdcb202c81918fb1025b9b7e5b49",
+      "file": "web/project-logo.webp"
+    },
+    "sectionFlag": {
+      "source": "TONecoFlags-catalog-standalone.html #193, explicitly selected by user",
+      "catalogueKey": null,
+      "emoji": null,
+      "file": "web/project-flag.webp",
+      "catalogueNumber": 193
+    },
+    "channel": "https://t.me/GroyperonTon"
+  }
+}
